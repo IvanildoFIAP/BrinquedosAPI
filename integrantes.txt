@@ -1,0 +1,14 @@
+========================================
+CHECKPOINT 4 - FIAP TDS
+Programação de API com BD, Swagger e Testes Unitários
+Professor: Dr. Marcel Stefan Wagner
+========================================
+
+INTEGRANTES DO GRUPO:
+
+1. Ivanildo Alfredo da Silva Filho - RM: 560049
+
+========================================
+LINK DO GITHUB:
+https://github.com/IvanildoFIAP/BrinquedosAPI/
+========================================
